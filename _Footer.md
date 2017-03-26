@@ -1,1 +1,1 @@
-Created By [John O'Grady](http://ogradyjohn.com/)    [Github](https://github.com/natedrake/)
+Created By [John O'Grady](http://ogradyjohn.com/)    Github [natedrake](https://github.com/natedrake/)
