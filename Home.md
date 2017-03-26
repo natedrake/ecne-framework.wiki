@@ -85,3 +85,5 @@ or
 ````
 http://yourdomain.com
 ````
+
+Next up, learn how [controllers work](https://github.com/natedrake/ecne-framework/wiki/Controllers).
