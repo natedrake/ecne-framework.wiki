@@ -1,4 +1,4 @@
-[Introduction & Installation]()
+[Introduction & Installation](https://github.com/natedrake/ecne-framework/wiki)
 
 [Controllers](https://github.com/natedrake/ecne-framework/wiki/Controllers)
 
