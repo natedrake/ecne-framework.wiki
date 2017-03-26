@@ -1,7 +1,7 @@
 ![Ecne Logo](https://s3-eu-west-1.amazonaws.com/ogradyjohn.com/logo.png) 
 # Ecne Framework
-1. [What is the Ecne Framework](https://github.com/natedrake/ecne-framework/wiki)
-2. [Installing the Framework](https://github.com/natedrake/ecne-framework/wiki)
+1. [What is the Ecne Framework](https://github.com/natedrake/ecne-framework/wiki#what-is-the-ecne-framework)
+2. [Installing the Framework](https://github.com/natedrake/ecne-framework/wiki#installing-the-ecne-framework)
 3. [Controllers](https://github.com/natedrake/ecne-framework/wiki/Controllers)
 4. [Views]()
 5. [Classes]()
